@@ -148,3 +148,11 @@ Wenn du Fehler in der App findest, eine Idee für eine Erweiterung der App hast 
 
 ## Gibt es eine Lifetime Lizenz?
 Grundsätzlich nicht, es ist aber möglich eine Lifetime Lizenz zu beantragen, welche in deinem IOB Mobile Account hinterlegt wird und auf beliebig vielen Geräten sowohl unter iOS als auch Android genutzt werden kann. Wenn du daran Interesse hast, melde dich bitte direkt bei uns unter support[at]thweb.net und wir melden uns schnellst möglich bei dir.
+
+## Datenschutz
+Wir sammeln keinerlei Daten von euch, die einzigen Daten die für die Funktionen der App benötigt und somit bei uns gespeichert werden sind:
+* Die E-Mail Adresse deines User Accounts
+* Falls du die Lizenz mit der jeweils anderen Plattform teilst, Hersteller und OS Version der Geräte die die geteilte Lizenz nutzen - dadurch kannst du die Geräte, die deine geteilte Lizenz nutzen identifizieren und nicht mehr benötigte selbst löschen
+* Die Backups deiner Konfigurationen, die du in deinem IOB Mobile Account erstellst - diese werden bereits in der App verschlüsselt und somit für uns unleserlich gespeichert. Wir sehen somit in eurem User Account keine Details der Konfigurationen
+
+Das wars auch schon, mehr Daten werden nicht erfasst. In einer zukünftigen Version wird die App noch um Firebase Crashlytics erweitert werden, dies hilft uns, Abstürze und Probleme zu identifizieren um diese effizient beheben zu können.
