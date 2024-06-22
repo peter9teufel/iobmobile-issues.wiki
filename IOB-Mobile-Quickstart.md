@@ -67,6 +67,14 @@ Der erste Schritt für dein Dashboard ist das Erstellen von Seiten, wechsle dazu
 
 Eine Seite kann als Unterseite einer anderen Seite definiert werden, Unterseiten werden so wie Fullscreen Widgets als Tab angezeigt. Eine Besonderheit bei Unterseiten ist, dass die Hauptseite nicht angezeigt wird wenn ihr keine Datenpunkte zugewiesen sind, d.h. man kann zB. eine Seite "Multimedia" als Hauptseite erstellen. "Multimedia" enthält jedoch keine Datenpunkte sondern nur Unterseiten für "Wohnzimmer", "Schlafzimmer" und "Terrasse". Im Menü hat man somit als Seite "Multimedia" zur Auswahl, öffnet man diese erhält man die Tabs für die Unterseiten, die leere Hauptseite wird nicht angezeigt. Enthält die Hauptseite ebenfalls Datenpunkte, wird diese natürlich wie gewohnt dargestellt.
 
+Jede Seite kann ihr Design selbst festlegen, um es etwas zu vereinfachen, kann das Design einer anderen Seite kopiert werden. Die verfügbaren Optionen sind:
+* Hintergrundfarbe oder alternativ Hintergrundbild für die Seite
+* Hintergrundbild kann weichgezeichnet und/oder abgedunkelt werden
+* Kacheln können halbtransparent angezeigt werden
+* Hintergrundfarbe für die Kacheln
+* Vordergrundfarbe für die Kacheln
+* optional: Rahmenfarbe und Rahmenstärke für die Kacheln
+
 ### Schritt 2: Datenpunkte hinzufügen
 Als nächstes wechselst du zum Tab "Adapter", dort siehst du eine Liste all deiner Adapter. Über das Suchfeld oben kannst du die Liste der Adapter filtern. Klicke auf einen Adapter um diesen zu öffnen und dessen Objekte und Datenpunkte anzuzeigen. Die Liste aus Objekten und Datenpunkten kannst du ebenfalls über das Suchfeld oben filtern. Datenpunkte die bereits hinzugefügt wurden sind mit einem Haken gekennzeichnet. Klicke auf das "+" bei einem Datenpunkt um diesen hinzuzufügen. Im Popup kannst du den Datenpunkt für dein Dashboard beliebig umbenennen und einer Seite zuweisen. Unter dem Namensfeld werden anhand der Objekt ID des Datenpunktes Vorschläge gemacht die du per Klick als Name übernehmen kannst. Tippe lange auf einen Vorschlag um diesen an den derzeitigen Namen hinten anzuhängen. Die Größe bestimmt wie viel Platz die Karte des Datenpunktes einnimmt, für einzelne Werte eignet sich 1x1 sehr gut, für größere Widgets wie zum Beispiel Kamerastreams machen größere Karten durchaus Sinn. Auf Smartphones wird die Größe automatisch angepasst, da hier nur eine maximale Breite von 2 möglich ist. Über den Typ des Datenpunktes legst du fest, wie dieser im Dashboard dargestellt wird:
 * Einzelwert: ein einzelner Wert (zB. Temperatur), die Einheit (zB. °C etc.) kann festgelegt werden
@@ -83,6 +91,7 @@ Als nächstes wechselst du zum Tab "Adapter", dort siehst du eine Liste all dein
 * Kamera Stream: hinterlege in einem Datenpunkt die URL zu deinem Kamerastream und wähle diesen Datenpunkt mit Typ Kamera Stream um den Stream in deinem Dashboard einzubinden. Unterstützt werden sowohl MJPEG (zB. MotionEye, viele IP Kameras) als auch RTSP Streams
 * Kamera Fullscreen Stream: wie Kamera Stream doch wieder mit eigener Seite zur großen Darstellung wie bei Fullscreen HTML
 * Text: für Datenpunkte die Text enthalten, verhält sich ähnlich wie Einzelwert, jedoch wird der Text bis zu einer gewissen Größe runterskaliert um die Darstellung auf der Kachel zu gewährleisten.
+* Bild: für Datenpunkte die den relativen Pfad zu einem Bild in ioBroker wie zB. Icon vom Adapter dasWetter (wird über den Web Adapter per http://<ip-iobroker>:8082<pfad-zum-bild> geladen) oder eine URL zu einem Bild im Web/Netzwerk (URL im Datenpunkt startet mit http:// bzw. https://). Bild kann skaliert werden oder die Kachel komplett ausfüllen, der Name des Datenpunktes kann als Overlay angezeigt werden.
 
 Für manche Typen kann noch ausgewählt werden:
 * Min/Max Werte (Slider) --> enthält der Datenpunkt in ioBroker Min/Max Werte, so werden diese beim Hinzufügen des Datenpunktes geladen. Wurde ein Slider vor dem Hinzufügen dieser Funktion erstellt kann dies über "Default Min/Max Werte wiederherstellen" nachgeholt werden. Definiert der Datenpunkt in ioBroker Min/Max Werte, so müssen die gewählten Min/Max Werte in diesem Bereich liegen.
