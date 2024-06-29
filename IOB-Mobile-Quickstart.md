@@ -99,6 +99,7 @@ Für manche Typen kann noch ausgewählt werden:
 * Werte anzeigen (Slider) --> zeigt zusätzlich den aktuellen Wert des Sliders sowie eine Beschriftung.
 * Bild skaliert oder Kachel komplett ausfüllen (Bild) --> Darstellung vom Datenpunkt Typ Bild
 * Dezimalstellen (Einzelwert) --> mit wie vielen Dezimalstellen soll ein Zahlenwert dargestellt werden, diese Einstellung hat keine Auswirkung wenn in den allgemeinen Einstellungen der Konfiguration die Option "Zahlenwerte runden" aktiviert ist
+* Änderung schützen --> überall da, wo auch was gesteuert wird über eine Kachel (On/Off Button, Taster, usw.) kann durch diese Option die Ausführung des Befehls durch vorherige Abfrage der Smartphone/Tablet Authentifizierung (Face/Touch ID bzw. Fingerprint) oder alternativ durch Eingabe des Konfigurations-PIN (muss im Tab "Konfiguration" --> PIN Schutz aktiviert sein) geschützt werden. Dies dient einerseits der Sicherheit, andererseits kann man so das versehentliche Auslösen von sensiblen Aktionen vermeiden
 
 Speichere zum Schluss deinen Datenpunkt mit Klick auf "Speichern".
 
