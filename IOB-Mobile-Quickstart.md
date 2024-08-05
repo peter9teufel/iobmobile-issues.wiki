@@ -65,7 +65,7 @@ Im Folgenden sind die einzelnen Schritte nochmal genauer erklärt.
 ### Schritt 1: Seiten erstellen
 Der erste Schritt für dein Dashboard ist das Erstellen von Seiten, wechsle dazu zum Tab "Seiten" und füge über das "+" neue Seiten hinzu. Für jede Seite wählst du einen Namen und ein Icon aus. Die Reihenfolge, in der deine Seiten im Menü angezeigt werden, kannst du bearbeiten indem du lange auf eine Seite tippst und diese per Drag & Drop an die neue Position ziehst.
 
-Eine Seite kann als Unterseite einer anderen Seite definiert werden, Unterseiten werden so wie Fullscreen Widgets als Tab angezeigt. Eine Besonderheit bei Unterseiten ist, dass die Hauptseite nicht angezeigt wird wenn ihr keine Datenpunkte zugewiesen sind, d.h. man kann zB. eine Seite "Multimedia" als Hauptseite erstellen. "Multimedia" enthält jedoch keine Datenpunkte sondern nur Unterseiten für "Wohnzimmer", "Schlafzimmer" und "Terrasse". Im Menü hat man somit als Seite "Multimedia" zur Auswahl, öffnet man diese erhält man die Tabs für die Unterseiten, die leere Hauptseite wird nicht angezeigt. Enthält die Hauptseite ebenfalls Datenpunkte, wird diese natürlich wie gewohnt dargestellt.
+Eine Seite kann als Unterseite einer anderen Seite definiert werden, Unterseiten werden entweder so wie Fullscreen Widgets als Tab, oder wenn ausgewählt mit eigener Überschrift als Bereich auf der Hauptseite angezeigt. Eine Besonderheit bei Unterseiten ist, dass die Hauptseite nicht angezeigt wird wenn ihr keine Datenpunkte zugewiesen sind, d.h. man kann zB. eine Seite "Multimedia" als Hauptseite erstellen. "Multimedia" enthält jedoch keine Datenpunkte sondern nur Unterseiten für "Wohnzimmer", "Schlafzimmer" und "Terrasse". Im Menü hat man somit als Seite "Multimedia" zur Auswahl, öffnet man diese erhält man die Tabs für die Unterseiten, die leere Hauptseite wird nicht angezeigt. Enthält die Hauptseite ebenfalls Datenpunkte, wird diese natürlich wie gewohnt dargestellt.
 
 Jede Seite kann ihr Design selbst festlegen, um es etwas zu vereinfachen, kann das Design einer anderen Seite kopiert werden. Die verfügbaren Optionen sind:
 * Hintergrundfarbe oder alternativ Hintergrundbild für die Seite
@@ -97,6 +97,7 @@ Als nächstes wechselst du zum Tab "Adapter", dort siehst du eine Liste all dein
 * RGB: Als Typ RGB muss der On/Off State der RGB Lampe zur Konfiguration verwendet werden, es kann dann ausgewählt werden, über welche Datenpunkte die Lampe gesteuert wird (Helligkeit und Datenpunkte je nach RGB Typ: HEX Farbwert, HSV, RGB). Die RGB Kachel zeigt dann in einer Kachel kombiniert einen On/Off Switch, einen Button um ein Popup mit Helligkeits-Slider zu öffnen sowie die aktuelle Farbe welche per Klick eine Farbauswahl öffnet.
 
 Für manche Typen kann noch ausgewählt werden:
+* Boolean Werte farbig: Werte von Boolean Datenpunkten können farbig dargestellt werden, die Farben für true/false können dabei selbst gewählt werden
 * Min/Max Werte (Slider) --> enthält der Datenpunkt in ioBroker Min/Max Werte, so werden diese beim Hinzufügen des Datenpunktes geladen. Wurde ein Slider vor dem Hinzufügen dieser Funktion erstellt kann dies über "Default Min/Max Werte wiederherstellen" nachgeholt werden. Definiert der Datenpunkt in ioBroker Min/Max Werte, so müssen die gewählten Min/Max Werte in diesem Bereich liegen.
 * Zeitpunkt der letzten Änderung anzeigen (On/Off, Taster, Einzelwert, Text)
 * Werte anzeigen (Slider) --> zeigt zusätzlich den aktuellen Wert des Sliders sowie eine Beschriftung.
@@ -104,6 +105,8 @@ Für manche Typen kann noch ausgewählt werden:
 * Bild skaliert oder Kachel komplett ausfüllen (Bild) --> Darstellung vom Datenpunkt Typ Bild
 * Dezimalstellen (Einzelwert) --> mit wie vielen Dezimalstellen soll ein Zahlenwert dargestellt werden, diese Einstellung hat keine Auswirkung wenn in den allgemeinen Einstellungen der Konfiguration die Option "Zahlenwerte runden" aktiviert ist
 * Änderung schützen --> überall da, wo auch was gesteuert wird über eine Kachel (On/Off Button, Taster, usw.) kann durch diese Option die Ausführung des Befehls durch vorherige Abfrage der Smartphone/Tablet Authentifizierung (Face/Touch ID bzw. Fingerprint) oder alternativ durch Eingabe des Konfigurations-PIN (muss im Tab "Konfiguration" --> PIN Schutz aktiviert sein) geschützt werden. Dies dient einerseits der Sicherheit, andererseits kann man so das versehentliche Auslösen von sensiblen Aktionen vermeiden
+
+**Disclaimer: **die App wird laufend für die Wünsche der User erweitert, verzeiht es mir also bitte, wenn es also mal Einstellungen gibt, die es noch nicht auf die Wiki Seite geschafft haben. 😄 
 
 Speichere zum Schluss deinen Datenpunkt mit Klick auf "Speichern".
 
